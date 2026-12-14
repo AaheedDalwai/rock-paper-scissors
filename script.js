@@ -20,11 +20,11 @@ function playGame() {
 
         humanChoice = humanChoice.toLowerCase();
 
-        if (humanChoice == computerChoice) div.textContent = `It's a draw! Both chose ${computerChoice}.`;
+        if (humanChoice === computerChoice) div.textContent = `It's a draw! Both chose ${computerChoice}.`;
 
-        else if (humanChoice == 'rock' && computerChoice == 'paper'
-            || humanChoice == 'paper' && computerChoice == 'scissors'
-            || humanChoice == 'scissors' && computerChoice == 'rock'){
+        else if (humanChoice === 'rock' && computerChoice === 'paper'
+            || humanChoice === 'paper' && computerChoice === 'scissors'
+            || humanChoice === 'scissors' && computerChoice === 'rock'){
             div.textContent = `You lose! ${computerChoice} beats ${humanChoice}.`;
             computerScore++;
         }
