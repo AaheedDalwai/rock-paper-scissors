@@ -30,7 +30,7 @@ function playGame() {
         }
 
         else {
-            div2.textContent = `You win! ${humanChoice} beats ${computerChoice}.`;
+            div.textContent = `You win! ${humanChoice} beats ${computerChoice}.`;
             humanScore++;
         }
         div2.textContent = "The score is: You - " + humanScore + ", Computer - " + computerScore;
